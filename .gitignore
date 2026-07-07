@@ -1,0 +1,25 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Data lake
+f1_data_lake/data/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
