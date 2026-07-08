@@ -7,7 +7,7 @@ from requests.packages.urllib3.util.retry import Retry
 
 # --- CONFIGURATION ---
 BASE_URL = "https://api.openf1.org/v1"
-TARGET_YEAR = 2023  # You can change this to 2024, 2025, etc.
+TARGET_YEAR = 2026  # You can change this to 2024, 2025, etc.
 DATA_DIR = "./data"
 
 # Setup robust HTTP session with retries and exponential backoff
