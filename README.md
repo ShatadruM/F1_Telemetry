@@ -1,5 +1,6 @@
 # 🏎️ F1 Digital Twin Simulation
-![Uploading ChatGPT Image Jul 11, 2026, 12_52_30 AM.png…]()
+<img width="1816" height="866" alt="ChatGPT Image Jul 11, 2026, 12_52_30 AM" src="https://github.com/user-attachments/assets/2b4d2dec-1a9a-4758-ada6-1ddd38b43efb" />
+
 
 
 An interactive, live-playback dashboard that reconstructs Formula 1 race sessions using synchronized telemetry, spatial mapping, and environmental data. Built with Python, Streamlit, and Plotly, this project processes millions of raw data points into a seamless "Digital Twin" experience.
