@@ -1,5 +1,6 @@
 # 🏎️ F1 Digital Twin Simulation
-<img src="assets/d3987c45-9da9-42e9-b458-a4f6ab0d4155.png" width="800" alt="F1 Dashboard Preview">
+<img width="1882" height="820" alt="d3987c45-9da9-42e9-b458-a4f6ab0d4155" src="https://github.com/user-attachments/assets/a8984b40-1332-4533-a1f6-2284b5defc95" />
+
 An interactive, live-playback dashboard that reconstructs Formula 1 race sessions using synchronized telemetry, spatial mapping, and environmental data. Built with Python, Streamlit, and Plotly, this project processes millions of raw data points into a seamless "Digital Twin" experience.
 
 ---
